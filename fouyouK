@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site d'amour</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            background-color: #f9f9f9;
+        }
+        .heart-button {
+            width: 100px;
+            height: 100px;
+            background: url('https://path-to-heart-image.png') no-repeat center;
+            background-size: contain;
+            border: none;
+            cursor: pointer;
+        }
+        .gift-box {
+            width: 80px;
+            height: 80px;
+            background-color: #ffcccb;
+            margin: 10px;
+            display: inline-block;
+            position: relative;
+            cursor: pointer;
+        }
+        .hidden-message {
+            display: none;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: white;
+            border: 1px solid #ccc;
+            padding: 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <button class="heart-button" onclick="showBoxes()"></button>
+    <div id="boxes" style="display: none;">
+        <div class="gift-box" onclick="revealMessage(0)"><div class="hidden-message" id="msg0"></div></div>
+        <div class="gift-box" onclick="revealMessage(1)"><div class="hidden-message" id="msg1">Squichy</div></div>
+        <div class="gift-box" onclick="revealMessage(2)"><div class="hidden-message" id="msg2">67</div></div>
+        <div class="gift-box" onclick="revealMessage(3)"><div class="hidden-message" id="msg3">Je t'aime Kysou</div></div>
+        <div class="gift-box" onclick="revealMessage(4)"><div class="hidden-message" id="msg4">T'es ma safe place coeur</div></div>
+        <div class="gift-box" onclick="revealMessage(5)"><div class="hidden-message" id="msg5">Mes nuits sans toi sont un calvert</div></div>
+        <div class="gift-box" onclick="revealMessage(6)"><div class="hidden-message" id="msg6">mon amour pour toi grandit chaques jour ne l'oublie pas</div></div>
+        <div class="gift-box" onclick="revealMessage(7)"><div class="hidden-message" id="msg7">GOUGOUGAGA GOUGOUGAGA</div></div>
+        <div class="gift-box" onclick="revealMessage(8)"><div class="hidden-message" id="msg8">Le temps il passe en x10 avec toi ca clc</div></div>
+        <div class="gift-box" onclick="revealMessage(9)"><div class="hidden-message" id="msg9">Je veux qu'ont aille loing ensemble</div></div>
+    </div>
+
+    <script>
+        function showBoxes() {
+            document.getElementById("boxes").style.display = 'block';
+        }
+
+        function revealMessage(index) {
+            document.getElementById(`msg${index}`).style.display = 'block';
+        }
+    </script>
+
+</body>
+</html>
